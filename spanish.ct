@@ -1,4 +1,4 @@
-## version $VER: JanoEditor.catalog 1.1 (17.03.2017).
+## version $VER: JanoEditor.catalog 2.0 (13.12.2026).
 ## codeset 0
 ## language español
 ;
@@ -237,6 +237,9 @@ Grabar prefs.
 MSG_SAVEPREFSAS
 Grabar prefs. como...
 ;Save prefs as...
+MSG_SHOWLINENUMBERS
+Mostrar números de línea
+; Show line numbers
 ;
 ;
 ;

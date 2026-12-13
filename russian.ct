@@ -1,4 +1,4 @@
-## version $VER: JanoEditor.catalog 1.2 (17.03.2017)
+## version $VER: JanoEditor.catalog 2.0 (13.12.2026)
 ## codeset 2104
 ## language russian
 ;
@@ -177,6 +177,9 @@ MSG_SAVEPREFS
 ;
 MSG_SAVEPREFSAS
 Сохранить настройки как...
+MSG_SHOWLINENUMBERS
+Показать номера строк
+; Show line numbers
 ;
 ;
 ;

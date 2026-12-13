@@ -1,4 +1,4 @@
-## version $VER: JanoEditor.catalog 1.0 (06.08.2026)
+## version $VER: JanoEditor.catalog 2.0 (13.12.2026)
 ## language svenska
 ## codeset 0
 ;
@@ -217,6 +217,9 @@ Spara inställningar
 MSG_SAVEPREFSAS
 Spara inställningar som...
 ; Save preferences as...
+MSG_SHOWLINENUMBERS
+Visa radnummer
+; Show line numbers
 ;
 ERR_BADOS
 Föråldrat OS. Installera v2.0 eller senare.

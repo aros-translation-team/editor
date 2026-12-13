@@ -1,4 +1,4 @@
-## version $VER: Editor.catalog 1.5 (17.03.2017)
+## version $VER: Editor.catalog 2.0 (13.12.2026)
 ## language polski
 ## codeset 5
 ;
@@ -217,6 +217,9 @@ Zapisz preferencje
 MSG_SAVEPREFSAS
 Zapisz preferencje jako...
 ; Save preferences as...
+MSG_SHOWLINENUMBERS
+Poka¿ numery wierszy
+; Show line numbers
 ;
 ERR_BADOS
 Przestarza³a wersja systemu. Zainstaluj wersjê v2.0 lub nowsz±.

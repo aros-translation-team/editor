@@ -1,7 +1,7 @@
 ;
 ; JanoEditor.catalog
 ;
-## version $VER: JanoEditor.catalog 1.1 (17.03.2017).
+## version $VER: JanoEditor.catalog 2.0 (13.12.2026).
 ## codeset 0
 ## language suomi
 ;
@@ -170,6 +170,9 @@ Tallenna asetukset
 ;
 MSG_SAVEPREFSAS
 Tallenna asetukset nimellä...
+MSG_SHOWLINENUMBERS
+Näytä rivinumerot
+; Show line numbers
 ;
 ERR_BADOS
 Wanha käyttis! Asenna v2.0 tai uudempi.

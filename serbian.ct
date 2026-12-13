@@ -1,4 +1,4 @@
-## version $VER: JanoEditor.catalog 1.0 (06.08.2026)
+## version $VER: JanoEditor.catalog 2.0 (13.12.2026)
 ## language srpski
 ## codeset 8
 ;
@@ -217,6 +217,9 @@ Snimi podeçavanja
 MSG_SAVEPREFSAS
 Snimi podeçavanja kao...
 ; Save preferences as...
+MSG_SHOWLINENUMBERS
+Prika§i brojeve redova
+; Show line numbers
 ;
 ERR_BADOS
 Zastareo OS. Instalirajte v2.0 ili noviji.
