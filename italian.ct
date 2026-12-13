@@ -1,4 +1,4 @@
-## version $VER: JanoEditor.catalog 1.1 (12.05.2023)
+## version $VER: JanoEditor.catalog 2.0 (13.12.2026)
 ## codeset 0
 ## language italiano
 ; Authors: AMIGASYSTEM
@@ -228,6 +228,9 @@ Salva preferenze
 MSG_SAVEPREFSAS
 Salva preferenze come...
 ; Save preferences as...
+MSG_SHOWLINENUMBERS
+Mostra numeri di riga
+; Show line numbers
 ;
 ;
 ;

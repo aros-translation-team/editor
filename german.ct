@@ -1,4 +1,4 @@
-## version $VER: Editor.catalog 1.6 (17.03.2017)
+## version $VER: Editor.catalog 2.0 (13.12.2026)
 ## language deutsch
 ## codeset 0
 ;
@@ -236,6 +236,9 @@ Einstellungen speichern
 MSG_SAVEPREFSAS
 Einstellungen speichern als...
 ; Save preferences as...
+MSG_SHOWLINENUMBERS
+Zeilennummern anzeigen
+; Show line numbers
 ;
 ;
 ;

@@ -1,4 +1,4 @@
-## version $VER: JanoEditor.catalog 1.1 (07.11.2021)
+## version $VER: JanoEditor.catalog 2.0 (13.12.2026)
 ## language türkçe
 ## codeset 12
 ;
@@ -236,6 +236,9 @@ Tercihleri kaydet
 MSG_SAVEPREFSAS
 Tercihleri farklý kaydet...
 ; Save preferences as...
+MSG_SHOWLINENUMBERS
+Satýr numaralarýný göster
+; Show line numbers
 ;
 ;
 ;

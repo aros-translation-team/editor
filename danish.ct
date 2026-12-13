@@ -1,4 +1,4 @@
-## version $VER: JanoEditor.catalog 1.1 (17.03.2017)
+## version $VER: JanoEditor.catalog 2.0 (13.12.2026)
 ## language dansk
 ## codeset 0
 ;
@@ -237,6 +237,9 @@ Gem indstillinger
 MSG_SAVEPREFSAS
 Gem indstillinger som...
 ; Save preferences as...
+MSG_SHOWLINENUMBERS
+Vis linjenumre
+; Show line numbers
 ;
 ;
 ;
