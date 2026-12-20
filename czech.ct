@@ -1,4 +1,4 @@
-## version $VER: Editor.catalog 1.6 (17.03.2017)
+## version $VER: Editor.catalog 2.0 (13.12.2026)
 ## language czech
 ## codeset 5
 ;
@@ -236,6 +236,9 @@ Ulo¾it
 MSG_SAVEPREFSAS
 Ulo¾it jako...
 ; Save preferences as...
+MSG_SHOWLINENUMBERS
+Zobrazit èísla øádkù
+; Show line numbers
 ;
 ;
 ;

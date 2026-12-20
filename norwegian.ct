@@ -1,7 +1,7 @@
 ;
 ; JanoEditor.catalog
 ;
-## version $VER: JanoEditor.catalog 1.1 (20.05.2019).
+## version $VER: JanoEditor.catalog 2.0 (13.12.2026).
 ## codeset 0
 ## language norsk
 ;
@@ -170,6 +170,9 @@ Lagre innstillinger
 ;
 MSG_SAVEPREFSAS
 Lagre innstillinger som...
+MSG_SHOWLINENUMBERS
+Vis linjenumre
+; Show line numbers
 ;
 ERR_BADOS
 Krever OS v2.0 eller høyere.

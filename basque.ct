@@ -1,4 +1,4 @@
-## version $VER: JanoEditor.catalog 1.0 (06.08.2026)
+## version $VER: JanoEditor.catalog 2.0 (13.12.2026)
 ## codeset 0
 ## language euskara
 ;
@@ -235,6 +235,9 @@ Hobespenak gorde.
 MSG_SAVEPREFSAS
 Gorde hobespenak bezala...
 ;Save prefs as...
+MSG_SHOWLINENUMBERS
+Erakutsi lerro-zenbakiak
+; Show line numbers
 ;
 ;
 ;

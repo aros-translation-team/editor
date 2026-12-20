@@ -179,6 +179,9 @@ Save preferences
 MSG_SAVEPREFSAS (//)
 Save preferences as...
 ;
+MSG_SHOWLINENUMBERS (//)
+Show line numbers
+;
 ;
 ;
 ; *****************************

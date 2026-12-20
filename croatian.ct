@@ -1,4 +1,4 @@
-## version $VER: Editor.catalog 1.5 (17.03.2017)
+## version $VER: Editor.catalog 2.0 (13.12.2026)
 ## language hrvatski
 ## codeset 5
 ;
@@ -236,6 +236,9 @@ Spremi postavke
 MSG_SAVEPREFSAS
 Spremi postavke kao...
 ; Save preferences as...
+MSG_SHOWLINENUMBERS
+Prika¾i brojeve redaka
+; Show line numbers
 ;
 ;
 ;
